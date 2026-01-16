@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick and Morty API - Consumo de Datos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Rick and Morty API</h1>
+            <p>Actividad de Consumo de API REST</p>
+        </header>
+
+        <!-- Panel de Botones -->
+        <div class="button-panel">
+            <button id="btnObtenerPersonajes" class="btn btn-primary">
+                Obtener Personajes de la API
+            </button>
+            <button id="btnMostrarLista" class="btn btn-secondary" disabled>
+                Mostrar Lista de Personajes
+            </button>
+            <button id="btnAgruparEspecie" class="btn btn-secondary" disabled>
+                Agrupar por Especie
+            </button>
+            <button id="btnMostrarFicha" class="btn btn-secondary" disabled>
+                Mostrar Ficha de Personaje
+            </button>
+        </div>
+
+        <!-- Indicador de estado -->
+        <div id="estadoCarga" class="estado-carga"></div>
+
+        <!-- Área de Resultados -->
+        <div id="resultado" class="resultado"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
